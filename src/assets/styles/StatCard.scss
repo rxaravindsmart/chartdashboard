@@ -1,0 +1,37 @@
+.stat-card {
+  color: white;
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  border-radius: 12px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.05);
+
+  .circle-top {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+
+  .circle-bottom {
+    position: absolute;
+    bottom: -30px;
+    right: 10px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+
+  .stat-title {
+    font-weight: 600;
+  }
+
+  .stat-value {
+    font-weight: 700;
+    margin-top: 8px;
+  }
+}

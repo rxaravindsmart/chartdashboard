@@ -1,0 +1,113 @@
+.dashboard-container {
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    .header-title {
+      font-weight: bold;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 16px;
+
+      .date-picker {
+        display: flex;
+        align-items: center;
+        background-color: white;
+        border-radius: 4px;
+        border: 1px solid $divider;
+        padding: 0 8px;
+
+        .date-text {
+          margin: 0 8px;
+        }
+
+        .calendar-icon {
+          color: #666;
+          margin-right: 8px;
+        }
+      }
+
+      .download-button {
+        background-color: #42a5f5;
+      }
+    }
+  }
+
+  .org-info-card {
+    padding: 24px;
+    height: 100%;
+    background-color: $primary-main;
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    .info-row {
+      display: flex;
+      align-items: center;
+      margin-bottom: 16px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      .icon-box {
+        margin-right: 16px;
+        padding: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 4px;
+
+        &.no-border {
+          border: none;
+        }
+      }
+    }
+  }
+
+  .chart-card {
+    padding: 16px;
+    height: 100%;
+    border-radius: 12px;
+
+    .chart-title {
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 16px;
+    }
+  }
+
+  .summary-card {
+    padding: 16px;
+    border-radius: 8px;
+
+    .card-title {
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 4px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      .stat-value {
+        font-weight: bold;
+
+        &.success {
+          color: $success-main;
+        }
+      }
+    }
+  }
+}

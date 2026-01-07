@@ -1,0 +1,38 @@
+.header-appbar {
+  background-color: $background-paper !important;
+  color: $text-primary !important;
+  box-shadow: none;
+  border-bottom: 1px solid $divider;
+
+  @media (min-width: $breakpoint-md) {
+    width: calc(100% - #{$drawer-width});
+    margin-left: $drawer-width;
+  }
+}
+
+.header-title {
+  font-weight: bold;
+}
+
+.header-subtitle {
+  color: $primary-main;
+  margin-left: 8px;
+}
+
+.header-chip {
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 16px;
+  padding: 4px 16px;
+
+  @media (max-width: 600px) {
+    display: none;
+  }
+}
+
+.header-avatar {
+  background-color: $primary-main;
+  width: 32px;
+  height: 32px;
+}

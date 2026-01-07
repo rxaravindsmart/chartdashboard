@@ -1,0 +1,70 @@
+.asset-card {
+  padding: 16px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  position: relative;
+  height: 100%;
+
+  .arrow-icon-container {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    .icon-box {
+      background-color: #e0e0e0;
+      border-radius: 4px;
+      padding: 4px;
+      display: flex;
+
+      .arrow-icon {
+        color: #666;
+      }
+    }
+  }
+
+  .asset-details {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px;
+    row-gap: 12px;
+
+    .label {
+      font-weight: bold;
+    }
+  }
+}
+
+.department-asset-section {
+  margin-bottom: 32px;
+
+  .section-header {
+    background-color: #42a5f5;
+    color: white;
+    padding: 16px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    .header-left {
+      .subtitle {
+        opacity: 0.9;
+      }
+
+      .title {
+        font-weight: bold;
+      }
+    }
+
+    .header-right {
+      text-align: right;
+
+      .stat-text {
+        display: block;
+      }
+    }
+  }
+}

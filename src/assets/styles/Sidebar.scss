@@ -1,0 +1,94 @@
+.sidebar-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: $primary-main;
+  color: white;
+
+  .sidebar-header {
+    padding: 24px;
+    display: flex;
+    align-items: center;
+
+    .brand-text {
+      color: white;
+      font-weight: bold;
+    }
+  }
+
+  .sidebar-menu {
+    flex-grow: 1;
+
+    .menu-item-button {
+      margin: 4px 16px;
+      border-radius: 24px;
+      padding: 8px 16px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+
+      &.active-parent {
+        background-color: white;
+        color: #448aff; // Blue color matching the design
+
+        .menu-icon {
+          color: #448aff;
+        }
+
+        &:hover {
+          background-color: white;
+        }
+      }
+
+      .menu-icon {
+        color: white;
+        min-width: 40px;
+      }
+    }
+
+    .submenu-list {
+      position: relative;
+      margin-left: 36px; // Align with icon center
+      padding-left: 16px;
+      border-left: 1px solid rgba(255, 255, 255, 0.3);
+
+      .submenu-item {
+        padding: 8px 16px;
+        margin: 4px 0;
+        border-radius: 8px;
+
+        .MuiTypography-root {
+          font-size: 0.9rem;
+          color: rgba(255, 255, 255, 0.9);
+        }
+
+        &:hover {
+          background-color: rgba(255, 255, 255, 0.05);
+        }
+      }
+    }
+  }
+
+  .sidebar-footer {
+    padding: 16px;
+
+    .footer-button {
+      color: white;
+      border-color: rgba(255, 255, 255, 0.3);
+      margin-bottom: 8px;
+      justify-content: flex-start;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+.drawer-paper {
+  box-sizing: border-box;
+  width: $drawer-width;
+  border: none;
+}

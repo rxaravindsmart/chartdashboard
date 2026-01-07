@@ -1,0 +1,14 @@
+.main-layout-container {
+  display: flex;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 24px;
+  background-color: $background-default;
+  min-height: 100vh;
+
+  @media (min-width: $breakpoint-md) {
+    width: calc(100% - #{$drawer-width});
+  }
+}
